@@ -1,0 +1,12 @@
+{
+  "name": "Ostad AI Assistant",
+  "description": "A multilingual AI assistant (Bengali & English) with voice control and system operation simulation. Activates with 'ostad koi re'.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "voice_control",
+    "multilingual_ai",
+    "system_simulation"
+  ]
+}
